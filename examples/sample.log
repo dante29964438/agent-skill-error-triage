@@ -1,0 +1,11 @@
+2026-01-05T09:58:11Z INFO worker started, queue=emails concurrency=4
+2026-01-05T09:59:02Z INFO processed job 1001 in 212ms
+2026-01-05T10:01:00Z ERROR request 42 failed: connection refused to 10.0.0.5:5432
+2026-01-05T10:01:30Z ERROR request 43 failed: connection refused to 10.0.0.5:5432
+2026-01-05T10:02:10Z WARN retry queue depth is 812
+2026-01-05T10:02:44Z ERROR request 51 failed: connection refused to 10.0.0.9:5432
+2026-01-05T10:03:05Z ERROR upstream returned 429 rate limit exceeded for account 7781
+2026-01-05T10:03:40Z ERROR upstream returned 429 rate limit exceeded for account 9020
+2026-01-05T10:04:12Z ERROR ValueError: invalid input for field 'email' in payload 331
+2026-01-05T10:05:00Z CRITICAL disk write failed: No space left on device
+2026-01-05T10:05:31Z INFO health check ok
